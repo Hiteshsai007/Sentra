@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#0A0A0F</color>
+    <string name="app_name">Sentra</string>
+    <string name="device_admin_description">Sentra monitors failed lock-screen attempts to detect potential theft and protect your device.</string>
+    <string name="notification_channel_name">Sentra Protection</string>
+    <string name="notification_channel_silent">Sentra Background</string>
+    <style name="Theme.Sentra" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>

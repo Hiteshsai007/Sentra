@@ -1,0 +1,484 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.sentra.app"
+4    android:versionCode="1"
+5    android:versionName="1.0.0-mvp" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="29"
+9        android:targetSdkVersion="35" />
+10
+11    <!-- Permissions -->
+12    <uses-permission android:name="android.permission.CAMERA" />
+12-->E:\sentra\android\app\src\main\AndroidManifest.xml:6:5-65
+12-->E:\sentra\android\app\src\main\AndroidManifest.xml:6:22-62
+13    <uses-permission android:name="android.permission.SEND_SMS" />
+13-->E:\sentra\android\app\src\main\AndroidManifest.xml:7:5-67
+13-->E:\sentra\android\app\src\main\AndroidManifest.xml:7:22-64
+14    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+14-->E:\sentra\android\app\src\main\AndroidManifest.xml:8:5-75
+14-->E:\sentra\android\app\src\main\AndroidManifest.xml:8:22-72
+15    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+15-->E:\sentra\android\app\src\main\AndroidManifest.xml:9:5-79
+15-->E:\sentra\android\app\src\main\AndroidManifest.xml:9:22-76
+16    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+16-->E:\sentra\android\app\src\main\AndroidManifest.xml:10:5-81
+16-->E:\sentra\android\app\src\main\AndroidManifest.xml:10:22-78
+17    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION" />
+17-->E:\sentra\android\app\src\main\AndroidManifest.xml:11:5-85
+17-->E:\sentra\android\app\src\main\AndroidManifest.xml:11:22-82
+18    <uses-permission android:name="android.permission.INTERNET" />
+18-->E:\sentra\android\app\src\main\AndroidManifest.xml:12:5-67
+18-->E:\sentra\android\app\src\main\AndroidManifest.xml:12:22-64
+19    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+19-->E:\sentra\android\app\src\main\AndroidManifest.xml:13:5-77
+19-->E:\sentra\android\app\src\main\AndroidManifest.xml:13:22-74
+20    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CAMERA" />
+20-->E:\sentra\android\app\src\main\AndroidManifest.xml:14:5-84
+20-->E:\sentra\android\app\src\main\AndroidManifest.xml:14:22-81
+21    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_LOCATION" />
+21-->E:\sentra\android\app\src\main\AndroidManifest.xml:15:5-86
+21-->E:\sentra\android\app\src\main\AndroidManifest.xml:15:22-83
+22    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+22-->E:\sentra\android\app\src\main\AndroidManifest.xml:16:5-81
+22-->E:\sentra\android\app\src\main\AndroidManifest.xml:16:22-78
+23    <uses-permission android:name="android.permission.WAKE_LOCK" />
+23-->E:\sentra\android\app\src\main\AndroidManifest.xml:17:5-68
+23-->E:\sentra\android\app\src\main\AndroidManifest.xml:17:22-65
+24    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+24-->E:\sentra\android\app\src\main\AndroidManifest.xml:18:5-77
+24-->E:\sentra\android\app\src\main\AndroidManifest.xml:18:22-74
+25
+26    <uses-feature
+26-->E:\sentra\android\app\src\main\AndroidManifest.xml:20:5-85
+27        android:name="android.hardware.camera"
+27-->E:\sentra\android\app\src\main\AndroidManifest.xml:20:19-57
+28        android:required="false" />
+28-->E:\sentra\android\app\src\main\AndroidManifest.xml:20:58-82
+29    <uses-feature
+29-->E:\sentra\android\app\src\main\AndroidManifest.xml:21:5-91
+30        android:name="android.hardware.camera.front"
+30-->E:\sentra\android\app\src\main\AndroidManifest.xml:21:19-63
+31        android:required="false" />
+31-->E:\sentra\android\app\src\main\AndroidManifest.xml:21:64-88
+32
+33    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+33-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:24:5-79
+33-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:24:22-76
+34
+35    <permission
+35-->[androidx.core:core:1.15.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\ff7f85ef50f0f1e94c9b102c6bb6b85d\transformed\core-1.15.0\AndroidManifest.xml:22:5-24:47
+36        android:name="com.sentra.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+36-->[androidx.core:core:1.15.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\ff7f85ef50f0f1e94c9b102c6bb6b85d\transformed\core-1.15.0\AndroidManifest.xml:23:9-81
+37        android:protectionLevel="signature" />
+37-->[androidx.core:core:1.15.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\ff7f85ef50f0f1e94c9b102c6bb6b85d\transformed\core-1.15.0\AndroidManifest.xml:24:9-44
+38
+39    <uses-permission android:name="com.sentra.app.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+39-->[androidx.core:core:1.15.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\ff7f85ef50f0f1e94c9b102c6bb6b85d\transformed\core-1.15.0\AndroidManifest.xml:26:5-97
+39-->[androidx.core:core:1.15.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\ff7f85ef50f0f1e94c9b102c6bb6b85d\transformed\core-1.15.0\AndroidManifest.xml:26:22-94
+40
+41    <application
+41-->E:\sentra\android\app\src\main\AndroidManifest.xml:23:5-90:19
+42        android:name="com.sentra.app.SentraApplication"
+42-->E:\sentra\android\app\src\main\AndroidManifest.xml:24:9-42
+43        android:allowBackup="false"
+43-->E:\sentra\android\app\src\main\AndroidManifest.xml:25:9-36
+44        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+44-->[androidx.core:core:1.15.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\ff7f85ef50f0f1e94c9b102c6bb6b85d\transformed\core-1.15.0\AndroidManifest.xml:28:18-86
+45        android:debuggable="true"
+46        android:extractNativeLibs="false"
+47        android:icon="@mipmap/ic_launcher"
+47-->E:\sentra\android\app\src\main\AndroidManifest.xml:26:9-43
+48        android:label="@string/app_name"
+48-->E:\sentra\android\app\src\main\AndroidManifest.xml:27:9-41
+49        android:networkSecurityConfig="@xml/network_security_config"
+49-->E:\sentra\android\app\src\main\AndroidManifest.xml:30:9-69
+50        android:supportsRtl="true"
+50-->E:\sentra\android\app\src\main\AndroidManifest.xml:28:9-35
+51        android:theme="@style/Theme.Sentra"
+51-->E:\sentra\android\app\src\main\AndroidManifest.xml:29:9-44
+52        android:usesCleartextTraffic="true" >
+52-->E:\sentra\android\app\src\main\AndroidManifest.xml:31:9-44
+53
+54        <!-- Main Activity -->
+55        <activity
+55-->E:\sentra\android\app\src\main\AndroidManifest.xml:35:9-43:20
+56            android:name="com.sentra.app.ui.MainActivity"
+56-->E:\sentra\android\app\src\main\AndroidManifest.xml:36:13-44
+57            android:exported="true"
+57-->E:\sentra\android\app\src\main\AndroidManifest.xml:37:13-36
+58            android:theme="@style/Theme.Sentra" >
+58-->E:\sentra\android\app\src\main\AndroidManifest.xml:38:13-48
+59            <intent-filter>
+59-->E:\sentra\android\app\src\main\AndroidManifest.xml:39:13-42:29
+60                <action android:name="android.intent.action.MAIN" />
+60-->E:\sentra\android\app\src\main\AndroidManifest.xml:40:17-69
+60-->E:\sentra\android\app\src\main\AndroidManifest.xml:40:25-66
+61
+62                <category android:name="android.intent.category.LAUNCHER" />
+62-->E:\sentra\android\app\src\main\AndroidManifest.xml:41:17-77
+62-->E:\sentra\android\app\src\main\AndroidManifest.xml:41:27-74
+63            </intent-filter>
+64        </activity>
+65
+66        <!-- Device Admin Receiver — watches for failed password attempts -->
+67        <receiver
+67-->E:\sentra\android\app\src\main\AndroidManifest.xml:46:9-59:20
+68            android:name="com.sentra.app.receiver.SentraDeviceAdmin"
+68-->E:\sentra\android\app\src\main\AndroidManifest.xml:47:13-55
+69            android:exported="true"
+69-->E:\sentra\android\app\src\main\AndroidManifest.xml:50:13-36
+70            android:label="@string/app_name"
+70-->E:\sentra\android\app\src\main\AndroidManifest.xml:48:13-45
+71            android:permission="android.permission.BIND_DEVICE_ADMIN" >
+71-->E:\sentra\android\app\src\main\AndroidManifest.xml:49:13-70
+72            <meta-data
+72-->E:\sentra\android\app\src\main\AndroidManifest.xml:51:13-53:65
+73                android:name="android.app.device_admin"
+73-->E:\sentra\android\app\src\main\AndroidManifest.xml:52:17-56
+74                android:resource="@xml/device_admin_policies" />
+74-->E:\sentra\android\app\src\main\AndroidManifest.xml:53:17-62
+75
+76            <intent-filter>
+76-->E:\sentra\android\app\src\main\AndroidManifest.xml:54:13-58:29
+77                <action android:name="android.app.action.DEVICE_ADMIN_ENABLED" />
+77-->E:\sentra\android\app\src\main\AndroidManifest.xml:55:17-82
+77-->E:\sentra\android\app\src\main\AndroidManifest.xml:55:25-79
+78                <action android:name="android.app.action.ACTION_PASSWORD_FAILED" />
+78-->E:\sentra\android\app\src\main\AndroidManifest.xml:56:17-84
+78-->E:\sentra\android\app\src\main\AndroidManifest.xml:56:25-81
+79                <action android:name="android.app.action.ACTION_PASSWORD_SUCCEEDED" />
+79-->E:\sentra\android\app\src\main\AndroidManifest.xml:57:17-87
+79-->E:\sentra\android\app\src\main\AndroidManifest.xml:57:25-84
+80            </intent-filter>
+81        </receiver>
+82
+83        <!-- Trigger Service — orchestrates evidence capture -->
+84        <service
+84-->E:\sentra\android\app\src\main\AndroidManifest.xml:62:9-65:40
+85            android:name="com.sentra.app.service.TriggerService"
+85-->E:\sentra\android\app\src\main\AndroidManifest.xml:63:13-51
+86            android:exported="false"
+86-->E:\sentra\android\app\src\main\AndroidManifest.xml:65:13-37
+87            android:foregroundServiceType="camera|location" />
+87-->E:\sentra\android\app\src\main\AndroidManifest.xml:64:13-60
+88
+89        <!-- Location Tracking Service — continuous pings post-trigger -->
+90        <service
+90-->E:\sentra\android\app\src\main\AndroidManifest.xml:68:9-71:40
+91            android:name="com.sentra.app.service.LocationTrackingService"
+91-->E:\sentra\android\app\src\main\AndroidManifest.xml:69:13-60
+92            android:exported="false"
+92-->E:\sentra\android\app\src\main\AndroidManifest.xml:71:13-37
+93            android:foregroundServiceType="location" />
+93-->E:\sentra\android\app\src\main\AndroidManifest.xml:70:13-53
+94
+95        <!-- Boot receiver — re-arm Sentra after device restart -->
+96        <receiver
+96-->E:\sentra\android\app\src\main\AndroidManifest.xml:74:9-80:20
+97            android:name="com.sentra.app.receiver.BootReceiver"
+97-->E:\sentra\android\app\src\main\AndroidManifest.xml:75:13-50
+98            android:exported="true" >
+98-->E:\sentra\android\app\src\main\AndroidManifest.xml:76:13-36
+99            <intent-filter>
+99-->E:\sentra\android\app\src\main\AndroidManifest.xml:77:13-79:29
+100                <action android:name="android.intent.action.BOOT_COMPLETED" />
+100-->E:\sentra\android\app\src\main\AndroidManifest.xml:78:17-79
+100-->E:\sentra\android\app\src\main\AndroidManifest.xml:78:25-76
+101            </intent-filter>
+102        </receiver>
+103
+104        <!-- WorkManager initializer -->
+105        <provider
+106            android:name="androidx.startup.InitializationProvider"
+106-->E:\sentra\android\app\src\main\AndroidManifest.xml:84:13-67
+107            android:authorities="com.sentra.app.androidx-startup"
+107-->E:\sentra\android\app\src\main\AndroidManifest.xml:85:13-68
+108            android:exported="false" >
+108-->E:\sentra\android\app\src\main\AndroidManifest.xml:86:13-37
+109            <meta-data
+109-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:34:13-36:52
+110                android:name="androidx.work.WorkManagerInitializer"
+110-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:35:17-68
+111                android:value="androidx.startup" />
+111-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:36:17-49
+112            <meta-data
+112-->[androidx.emoji2:emoji2:1.3.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\0c13c2b68c87aa5b24076c345cbb5473\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+113                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+113-->[androidx.emoji2:emoji2:1.3.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\0c13c2b68c87aa5b24076c345cbb5473\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+114                android:value="androidx.startup" />
+114-->[androidx.emoji2:emoji2:1.3.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\0c13c2b68c87aa5b24076c345cbb5473\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+115            <meta-data
+115-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\vynub\.gradle\caches\8.10.2\transforms\ff857cb9680da5f212d1dd813cf82e36\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:29:13-31:52
+116                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+116-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\vynub\.gradle\caches\8.10.2\transforms\ff857cb9680da5f212d1dd813cf82e36\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:30:17-78
+117                android:value="androidx.startup" />
+117-->[androidx.lifecycle:lifecycle-process:2.8.7] C:\Users\vynub\.gradle\caches\8.10.2\transforms\ff857cb9680da5f212d1dd813cf82e36\transformed\lifecycle-process-2.8.7\AndroidManifest.xml:31:17-49
+118            <meta-data
+118-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+119                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+120                android:value="androidx.startup" />
+120-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+121        </provider>
+122
+123        <service
+123-->[androidx.camera:camera-camera2:1.4.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\4bd08254ef51369f146ecd3753e0b1b4\transformed\camera-camera2-1.4.1\AndroidManifest.xml:24:9-33:19
+124            android:name="androidx.camera.core.impl.MetadataHolderService"
+124-->[androidx.camera:camera-camera2:1.4.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\4bd08254ef51369f146ecd3753e0b1b4\transformed\camera-camera2-1.4.1\AndroidManifest.xml:25:13-75
+125            android:enabled="false"
+125-->[androidx.camera:camera-camera2:1.4.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\4bd08254ef51369f146ecd3753e0b1b4\transformed\camera-camera2-1.4.1\AndroidManifest.xml:26:13-36
+126            android:exported="false" >
+126-->[androidx.camera:camera-camera2:1.4.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\4bd08254ef51369f146ecd3753e0b1b4\transformed\camera-camera2-1.4.1\AndroidManifest.xml:27:13-37
+127            <meta-data
+127-->[androidx.camera:camera-camera2:1.4.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\4bd08254ef51369f146ecd3753e0b1b4\transformed\camera-camera2-1.4.1\AndroidManifest.xml:30:13-32:89
+128                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+128-->[androidx.camera:camera-camera2:1.4.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\4bd08254ef51369f146ecd3753e0b1b4\transformed\camera-camera2-1.4.1\AndroidManifest.xml:31:17-103
+129                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+129-->[androidx.camera:camera-camera2:1.4.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\4bd08254ef51369f146ecd3753e0b1b4\transformed\camera-camera2-1.4.1\AndroidManifest.xml:32:17-86
+130        </service>
+131        <service
+131-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:39:9-45:35
+132            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
+132-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:40:13-88
+133            android:directBootAware="false"
+133-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:41:13-44
+134            android:enabled="@bool/enable_system_alarm_service_default"
+134-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:42:13-72
+135            android:exported="false" />
+135-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:43:13-37
+136        <service
+136-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:46:9-52:35
+137            android:name="androidx.work.impl.background.systemjob.SystemJobService"
+137-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:47:13-84
+138            android:directBootAware="false"
+138-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:48:13-44
+139            android:enabled="@bool/enable_system_job_service_default"
+139-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:49:13-70
+140            android:exported="true"
+140-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:50:13-36
+141            android:permission="android.permission.BIND_JOB_SERVICE" />
+141-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:51:13-69
+142        <service
+142-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:53:9-59:35
+143            android:name="androidx.work.impl.foreground.SystemForegroundService"
+143-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:54:13-81
+144            android:directBootAware="false"
+144-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:55:13-44
+145            android:enabled="@bool/enable_system_foreground_service_default"
+145-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:56:13-77
+146            android:exported="false" />
+146-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:57:13-37
+147
+148        <receiver
+148-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:61:9-66:35
+149            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
+149-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:62:13-88
+150            android:directBootAware="false"
+150-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:63:13-44
+151            android:enabled="true"
+151-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:64:13-35
+152            android:exported="false" />
+152-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:65:13-37
+153        <receiver
+153-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:67:9-77:20
+154            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
+154-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:68:13-106
+155            android:directBootAware="false"
+155-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:69:13-44
+156            android:enabled="false"
+156-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:70:13-36
+157            android:exported="false" >
+157-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:71:13-37
+158            <intent-filter>
+158-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:73:13-76:29
+159                <action android:name="android.intent.action.ACTION_POWER_CONNECTED" />
+159-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:74:17-87
+159-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:74:25-84
+160                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED" />
+160-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:75:17-90
+160-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:75:25-87
+161            </intent-filter>
+162        </receiver>
+163        <receiver
+163-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:78:9-88:20
+164            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
+164-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:79:13-104
+165            android:directBootAware="false"
+165-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:80:13-44
+166            android:enabled="false"
+166-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:81:13-36
+167            android:exported="false" >
+167-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:82:13-37
+168            <intent-filter>
+168-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:84:13-87:29
+169                <action android:name="android.intent.action.BATTERY_OKAY" />
+169-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:85:17-77
+169-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:85:25-74
+170                <action android:name="android.intent.action.BATTERY_LOW" />
+170-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:86:17-76
+170-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:86:25-73
+171            </intent-filter>
+172        </receiver>
+173        <receiver
+173-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:89:9-99:20
+174            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
+174-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:90:13-104
+175            android:directBootAware="false"
+175-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:91:13-44
+176            android:enabled="false"
+176-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:92:13-36
+177            android:exported="false" >
+177-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:93:13-37
+178            <intent-filter>
+178-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:95:13-98:29
+179                <action android:name="android.intent.action.DEVICE_STORAGE_LOW" />
+179-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:96:17-83
+179-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:96:25-80
+180                <action android:name="android.intent.action.DEVICE_STORAGE_OK" />
+180-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:97:17-82
+180-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:97:25-79
+181            </intent-filter>
+182        </receiver>
+183        <receiver
+183-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:100:9-109:20
+184            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
+184-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:101:13-103
+185            android:directBootAware="false"
+185-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:102:13-44
+186            android:enabled="false"
+186-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:103:13-36
+187            android:exported="false" >
+187-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:104:13-37
+188            <intent-filter>
+188-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:106:13-108:29
+189                <action android:name="android.net.conn.CONNECTIVITY_CHANGE" />
+189-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:107:17-79
+189-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:107:25-76
+190            </intent-filter>
+191        </receiver>
+192        <receiver
+192-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:110:9-121:20
+193            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
+193-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:111:13-88
+194            android:directBootAware="false"
+194-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:112:13-44
+195            android:enabled="false"
+195-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:113:13-36
+196            android:exported="false" >
+196-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:114:13-37
+197            <intent-filter>
+197-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:116:13-120:29
+198                <action android:name="android.intent.action.BOOT_COMPLETED" />
+198-->E:\sentra\android\app\src\main\AndroidManifest.xml:78:17-79
+198-->E:\sentra\android\app\src\main\AndroidManifest.xml:78:25-76
+199                <action android:name="android.intent.action.TIME_SET" />
+199-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:118:17-73
+199-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:118:25-70
+200                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+200-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:119:17-81
+200-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:119:25-78
+201            </intent-filter>
+202        </receiver>
+203        <receiver
+203-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:122:9-131:20
+204            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
+204-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:123:13-99
+205            android:directBootAware="false"
+205-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:124:13-44
+206            android:enabled="@bool/enable_system_alarm_service_default"
+206-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:125:13-72
+207            android:exported="false" >
+207-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:126:13-37
+208            <intent-filter>
+208-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:128:13-130:29
+209                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies" />
+209-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:129:17-98
+209-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:129:25-95
+210            </intent-filter>
+211        </receiver>
+212        <receiver
+212-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:132:9-142:20
+213            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
+213-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:133:13-78
+214            android:directBootAware="false"
+214-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:134:13-44
+215            android:enabled="true"
+215-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:135:13-35
+216            android:exported="true"
+216-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:136:13-36
+217            android:permission="android.permission.DUMP" >
+217-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:137:13-57
+218            <intent-filter>
+218-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:139:13-141:29
+219                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS" />
+219-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:140:17-88
+219-->[androidx.work:work-runtime:2.10.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\f25e4d0918f23568ea8c7193cb653db9\transformed\work-runtime-2.10.0\AndroidManifest.xml:140:25-85
+220            </intent-filter>
+221        </receiver>
+222
+223        <activity
+223-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\401ae62bc313110fc4c332b0942c7592\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:9-173
+224            android:name="com.google.android.gms.common.api.GoogleApiActivity"
+224-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\401ae62bc313110fc4c332b0942c7592\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:19-85
+225            android:exported="false"
+225-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\401ae62bc313110fc4c332b0942c7592\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:146-170
+226            android:theme="@android:style/Theme.Translucent.NoTitleBar" />
+226-->[com.google.android.gms:play-services-base:18.5.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\401ae62bc313110fc4c332b0942c7592\transformed\play-services-base-18.5.0\AndroidManifest.xml:5:86-145
+227
+228        <meta-data
+228-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\41b60ed9e397c60e49f5acfbb4fbf438\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:9-122
+229            android:name="com.google.android.gms.version"
+229-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\41b60ed9e397c60e49f5acfbb4fbf438\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:20-65
+230            android:value="@integer/google_play_services_version" />
+230-->[com.google.android.gms:play-services-basement:18.4.0] C:\Users\vynub\.gradle\caches\8.10.2\transforms\41b60ed9e397c60e49f5acfbb4fbf438\transformed\play-services-basement-18.4.0\AndroidManifest.xml:6:66-119
+231
+232        <service
+232-->[androidx.room:room-runtime:2.6.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\1bbaab6dfcc9cdb533d58688067fa1bd\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+233            android:name="androidx.room.MultiInstanceInvalidationService"
+233-->[androidx.room:room-runtime:2.6.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\1bbaab6dfcc9cdb533d58688067fa1bd\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+234            android:directBootAware="true"
+234-->[androidx.room:room-runtime:2.6.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\1bbaab6dfcc9cdb533d58688067fa1bd\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+235            android:exported="false" />
+235-->[androidx.room:room-runtime:2.6.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\1bbaab6dfcc9cdb533d58688067fa1bd\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+236
+237        <receiver
+237-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+238            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+238-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+239            android:directBootAware="false"
+239-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+240            android:enabled="true"
+240-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+241            android:exported="true"
+241-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+242            android:permission="android.permission.DUMP" >
+242-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+243            <intent-filter>
+243-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+244                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+244-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+244-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+245            </intent-filter>
+246            <intent-filter>
+246-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+247                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+247-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+247-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+248            </intent-filter>
+249            <intent-filter>
+249-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+250                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+250-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+250-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+251            </intent-filter>
+252            <intent-filter>
+252-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+253                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+253-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+253-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\vynub\.gradle\caches\8.10.2\transforms\49b1f54fc32cab3ab1ec3b0acc5efd2f\transformed\profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+254            </intent-filter>
+255        </receiver>
+256    </application>
+257
+258</manifest>

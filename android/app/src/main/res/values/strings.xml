@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Sentra</string>
+    <string name="device_admin_description">Sentra monitors failed lock-screen attempts to detect potential theft and protect your device.</string>
+    <string name="notification_channel_name">Sentra Protection</string>
+    <string name="notification_channel_silent">Sentra Background</string>
+</resources>
