@@ -259,18 +259,6 @@ Build and run the application
 
 ---
 
-# Future Enhancements
-
-* Real-time WebSocket tracking
-* Push notifications
-* Multi-device management
-* Cloud backup support
-* AI-based threat analysis
-* Emergency siren mode
-* Wearable integration
-
----
-
 # Legal Notice
 
 Certain features such as silent camera capture and deception-layer interfaces may have legal restrictions depending on jurisdiction. These features are gated and disabled in the MVP release until legal review is completed.
